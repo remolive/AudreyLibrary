@@ -1,0 +1,176 @@
+.book-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.book-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.book-cover {
+  flex-shrink: 0;
+  width: 80px;
+  height: 120px;
+}
+
+.book-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.book-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.book-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #2d3748;
+  line-height: 1.3;
+}
+
+.book-author {
+  color: #718096;
+  font-size: 0.9rem;
+}
+
+.book-year {
+  color: #a0aec0;
+  font-size: 0.85rem;
+}
+
+.book-status {
+  margin-top: 0.5rem;
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.status-read {
+  background: #c6f6d5;
+  color: #22543d;
+}
+
+.status-reading {
+  background: #bee3f8;
+  color: #2c5282;
+}
+
+.status-want-to-read {
+  background: #feebc8;
+  color: #7c2d12;
+}
+
+.book-rating {
+  display: flex;
+  gap: 0.25rem;
+  margin-top: 0.5rem;
+}
+
+.star {
+  cursor: pointer;
+  color: #cbd5e0;
+  transition: color 0.2s;
+}
+
+.star:hover {
+  color: #f6ad55;
+}
+
+.star.filled {
+  color: #f6ad55;
+}
+
+.book-actions {
+  margin-top: auto;
+}
+
+.add-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.add-button:hover {
+  transform: scale(1.05);
+}
+
+.status-options {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.status-option {
+  padding: 0.4rem 0.8rem;
+  background: #f7fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.status-option:hover {
+  background: #edf2f7;
+  border-color: #cbd5e0;
+}
+
+.library-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: auto;
+}
+
+.status-select {
+  padding: 0.4rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  background: white;
+  cursor: pointer;
+}
+
+.remove-button {
+  padding: 0.4rem 0.8rem;
+  background: #feb2b2;
+  color: #742a2a;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.remove-button:hover {
+  background: #fc8181;
+}
